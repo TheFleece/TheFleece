@@ -20,7 +20,7 @@ ceo [dota 2 mod manager](https://github.com/dota2modmanager/dota2-mod-manager). 
 
 | | |
 |---|---|
-| **[Dota 2 Mod Manager](https://github.com/dota2modmanager/dota2-mod-manager)** | 2700+ модов в один клик и мастерская, чтобы делать свои. windows, linux, macos. бесплатно, код открыт |
+| **[Dota 2 Mod Manager](https://github.com/dota2modmanager/dota2-mod-manager)** | 2700+ модов в один клик и мастерская, чтобы делать свои моды. windows, linux, macos. бесплатно, код открыт |
 | **[dota2modmanager.com](https://dota2modmanager.com)** | каталог, гайды и герои прямо в браузере |
 | **[Picker](https://github.com/TheFleece/picker)** | читает складской лист заказа вслух, чтобы руки были свободны |
 | **[Calamity co-op setup](https://github.com/TheFleece/calamity-coop-perfect-setup)** | сборка модов на террарию для игры с друзьями |

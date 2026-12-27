@@ -20,7 +20,7 @@ i make dota look the way you want: skins, effects, the map, the hud, icons, soun
 
 | | |
 |---|---|
-| **[Dota 2 Mod Manager](https://github.com/dota2modmanager/dota2-mod-manager)** | 2700+ mods in one click and a workshop to make your own. windows, linux, macos. free and open source |
+| **[Dota 2 Mod Manager](https://github.com/dota2modmanager/dota2-mod-manager)** | 2700+ mods in one click and a workshop to make your own mods. windows, linux, macos. free and open source |
 | **[dota2modmanager.com](https://dota2modmanager.com)** | the catalog, the guides and the heroes, in a browser |
 | **[Picker](https://github.com/TheFleece/picker)** | reads a warehouse picking list out loud, so your hands stay free |
 | **[Calamity co-op setup](https://github.com/TheFleece/calamity-coop-perfect-setup)** | a terraria modpack for playing with friends |
