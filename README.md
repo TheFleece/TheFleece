@@ -6,7 +6,7 @@
 
 ceo of [dota 2 mod manager](https://github.com/dota2modmanager/dota2-mod-manager). the title is big, the office is one chair
 
-i make dota look the way you want: skins, effects, the map, the hud, icons, sounds. valve gives you one cursor, i thought that was not enough
+i make dota look the way you want: skins, effects, the map, the hud, icons, sounds.
 
 <p align="center">
 <a href="https://github.com/dota2modmanager/dota2-mod-manager/releases/latest"><img src="https://img.shields.io/github/v/release/dota2modmanager/dota2-mod-manager?style=for-the-badge&labelColor=211f26&label=version&color=4f378b" alt="Latest version"></a>

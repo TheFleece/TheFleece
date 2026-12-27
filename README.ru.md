@@ -6,7 +6,7 @@
 
 ceo [dota 2 mod manager](https://github.com/dota2modmanager/dota2-mod-manager). должность большая, офис из одного стула
 
-делаю так, чтобы дота выглядела как ты хочешь: скины, эффекты, карта, худ, иконки, звуки. valve дала один курсор, мне показалось мало
+делаю так, чтобы дота выглядела как ты хочешь: скины, эффекты, карта, худ, иконки, звуки.
 
 <p align="center">
 <a href="https://github.com/dota2modmanager/dota2-mod-manager/releases/latest"><img src="https://img.shields.io/github/v/release/dota2modmanager/dota2-mod-manager?style=for-the-badge&labelColor=211f26&label=version&color=4f378b" alt="Latest version"></a>
