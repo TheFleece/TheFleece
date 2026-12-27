@@ -39,7 +39,7 @@ i make dota look the way you want: skins, effects, the map, the hud, icons, soun
 
 ### chip in
 
-the manager is free and stays free, a donation unlocks nothing. the money goes to me personally, not to the whole team
+the manager is free and stays free, a donation unlocks nothing. it goes to me personally
 
 chipped in - legend. didn't chip in - legend
 
